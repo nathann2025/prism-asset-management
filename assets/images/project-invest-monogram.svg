@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Project Invest — baroque PI monogram</title>
+  <defs>
+    <linearGradient id="gold" x1="17" y1="10" x2="79" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D7A7"/>
+      <stop offset=".48" stop-color="#B69B66"/>
+      <stop offset="1" stop-color="#80663D"/>
+    </linearGradient>
+    <linearGradient id="engraving" x1="26" y1="20" x2="72" y2="77" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1E2BB" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#8B7045" stop-opacity=".8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hand-drawn double cartouche and fine engraved inner border -->
+  <circle cx="48" cy="48" r="43.5" stroke="url(#gold)" stroke-width="1.7"/>
+  <circle cx="48" cy="48" r="39.5" stroke="url(#engraving)" stroke-width=".65"/>
+  <circle cx="48" cy="48" r="36.5" stroke="url(#gold)" stroke-width=".45" stroke-dasharray=".6 1.8" opacity=".8"/>
+  <circle cx="48" cy="48" r="41.6" stroke="url(#gold)" stroke-width=".35" stroke-dasharray=".5 2.15" opacity=".72"/>
+
+  <!-- Guilloché-style rays and jewel points around the seal -->
+  <path d="M48 9.5v3.2m0 70.6v3.2M9.5 48h3.2m70.6 0h3.2M20.75 20.75l2.25 2.25m49.99 49.99 2.26 2.26m0-56.5-2.26 2.25m-49.99 49.99-2.25 2.26M34.3 11.9l1.1 3m25.2 66.2 1.1 3M11.9 61.7l3-1.1m66.2-25.2 3-1.1M61.7 11.9l-1.1 3m-25.2 66.2-1.1 3M11.9 34.3l3 1.1m66.2 25.2 3 1.1" stroke="url(#engraving)" stroke-width=".55" stroke-linecap="round" opacity=".82"/>
+  <path d="m48 11.5 1.4 1.4-1.4 1.4-1.4-1.4 1.4-1.4Zm0 70.2 1.4 1.4-1.4 1.4-1.4-1.4 1.4-1.4ZM11.5 48l1.4-1.4 1.4 1.4-1.4 1.4-1.4-1.4Zm70.2 0 1.4-1.4 1.4 1.4-1.4 1.4-1.4-1.4Z" fill="url(#gold)"/>
+
+  <!-- Small acanthus scrolls at the four compass points -->
+  <path d="M48 4.5c-1.6 2.2-1.5 4.5 0 6.2 1.5-1.7 1.6-4 0-6.2Zm0 80.9c-1.6 2.2-1.5 4.5 0 6.2 1.5-1.7 1.6-4 0-6.2ZM4.5 48c2.2-1.6 4.5-1.5 6.2 0-1.7 1.5-4 1.6-6.2 0Zm80.9 0c2.2-1.6 4.5-1.5 6.2 0-1.7 1.5-4 1.6-6.2 0Z" fill="url(#gold)"/>
+  <path d="M17 25c2.5-4.1 6.4-6.2 10.1-5.8-1 3.8-3.1 6.8-7 8.3 2.6.1 4.6-.7 6.3-2.2m45.6 0c-2.5-4.1-6.4-6.2-10.1-5.8 1 3.8 3.1 6.8 7 8.3-2.6.1-4.6-.7-6.3-2.2M17 71c2.5 4.1 6.4 6.2 10.1 5.8-1-3.8-3.1-6.8-7-8.3 2.6-.1 4.6.7 6.3 2.2m45.6 0c-2.5 4.1-6.4 6.2-10.1 5.8 1-3.8 3.1-6.8 7-8.3-2.6-.1-4.6.7-6.3 2.2" stroke="url(#gold)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Royal acanthus sprays curl inward from the upper and lower cartouche -->
+  <path d="M48 19.5c-1.2-2.5-3.4-3.7-6.1-3.2.5 2.5 2.2 4.1 5 4.5-3.2.2-5.5 1.8-6.6 4.5 2.8.8 5.5-.2 7.7-2.9 2.2 2.7 4.9 3.7 7.7 2.9-1.1-2.7-3.4-4.3-6.6-4.5 2.8-.4 4.5-2 5-4.5-2.7-.5-4.9.7-6.1 3.2Zm0 57c-1.2 2.5-3.4 3.7-6.1 3.2.5-2.5 2.2-4.1 5-4.5-3.2-.2-5.5-1.8-6.6-4.5 2.8-.8 5.5.2 7.7 2.9 2.2-2.7 4.9-3.7 7.7-2.9-1.1 2.7-3.4 4.3-6.6 4.5 2.8.4 4.5 2 5 4.5-2.7.5-4.9-.7-6.1-3.2Z" fill="url(#gold)" stroke="#80663D" stroke-width=".45" stroke-linejoin="round"/>
+  <path d="M45.9 15.8c.7 1.2 1.4 2.1 2.1 2.8.7-.7 1.4-1.6 2.1-2.8m-4.2 64.4c.7-1.2 1.4-2.1 2.1-2.8.7.7 1.4 1.6 2.1 2.8" stroke="url(#engraving)" stroke-width=".65" stroke-linecap="round"/>
+
+  <!-- Fine leaf engraving on the side panels -->
+  <path d="M14.4 38.2c2.4-2.3 4.6-2.8 6.7-1.6-1.6 2.3-3.8 3.2-6.7 2.8 2.2 1.3 3.2 3.2 2.8 5.8-2.9-.7-4.5-2.7-4.9-6m69.2-.9c-2.4-2.3-4.6-2.8-6.7-1.6 1.6 2.3 3.8 3.2 6.7 2.8-2.2 1.3-3.2 3.2-2.8 5.8 2.9-.7 4.5-2.7 4.9-6M14.4 57.8c2.4 2.3 4.6 2.8 6.7 1.6-1.6-2.3-3.8-3.2-6.7-2.8 2.2-1.3 3.2-3.2 2.8-5.8-2.9.7-4.5 2.7-4.9 6m69.2.9c-2.4 2.3-4.6 2.8-6.7 1.6 1.6-2.3 3.8-3.2 6.7-2.8-2.2-1.3-3.2-3.2-2.8-5.8 2.9.7 4.5 2.7 4.9 6" stroke="url(#engraving)" stroke-width=".7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Interlaced, weighty old-style initials with engraved keylines -->
+  <text x="19" y="67" fill="url(#gold)" stroke="#80663D" stroke-width=".55" paint-order="stroke" font-family="Baskerville, 'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="54" font-weight="700" letter-spacing="-5">P</text>
+  <text x="49" y="67" fill="url(#gold)" stroke="#80663D" stroke-width=".55" paint-order="stroke" font-family="Baskerville, 'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="54" font-weight="700" letter-spacing="-5">I</text>
+
+  <!-- Engraved inner cartouche and tiny floral terminals -->
+  <path d="M31 76c4 2.1 7 2.2 10.2.2M54.8 76.2c3.2 2 6.2 1.9 10.2-.2M31.8 18.3c3.6-2 7-2 10.4-.2m11.6 0c3.4-1.8 6.8-1.8 10.4.2" stroke="url(#engraving)" stroke-width=".8" stroke-linecap="round"/>
+  <path d="M29.3 48c1.7-1.8 3.1-2.6 4.8-2.5-1 2.2-2.5 3.4-4.8 3.8 2.3.4 3.8 1.6 4.8 3.8-1.7.1-3.1-.7-4.8-2.5m37.4-2.6c-1.7-1.8-3.1-2.6-4.8-2.5 1 2.2 2.5 3.4 4.8 3.8-2.3.4-3.8 1.6-4.8 3.8 1.7.1 3.1-.7 4.8-2.5" stroke="url(#gold)" stroke-width=".65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1120" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Courtyard in late afternoon</title><desc id="desc">An original geometric illustration of stone arches, a reflecting pool and soft garden shadows.</desc>
+<defs><linearGradient id="wall" x1="160" y1="80" x2="830" y2="980" gradientUnits="userSpaceOnUse"><stop stop-color="#4D5A4F"/><stop offset="1" stop-color="#1D2822"/></linearGradient><linearGradient id="sun" x1="680" y1="190" x2="430" y2="840" gradientUnits="userSpaceOnUse"><stop stop-color="#D3C39A" stop-opacity=".72"/><stop offset="1" stop-color="#C6B78F" stop-opacity=".02"/></linearGradient><linearGradient id="water" x1="190" y1="750" x2="780" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#B7B997" stop-opacity=".48"/><stop offset="1" stop-color="#8B967B" stop-opacity=".05"/></linearGradient></defs>
+<path fill="#111511" d="M0 0h960v1120H0z"/><path fill="url(#wall)" d="M0 0h960v1120H0z"/>
+<path d="M78 1020V362C78 171 233 28 480 28s402 143 402 334v658" stroke="#D9D5C7" stroke-opacity=".46" stroke-width="2"/>
+<path d="M143 1020V373c0-165 126-290 337-290s337 125 337 290v647" stroke="#D9D5C7" stroke-opacity=".25" stroke-width="2"/>
+<path d="M220 1020V391c0-126 92-222 260-222s260 96 260 222v629" stroke="#D9D5C7" stroke-opacity=".34" stroke-width="2"/>
+<path d="M480 172v568h306V390c0-128-100-221-306-218Z" fill="url(#sun)"/>
+<path d="M0 740c217-43 389-50 523-17 154 38 286 28 437-12v409H0V740Z" fill="#17201A" fill-opacity=".82"/>
+<path d="M132 844h696v162H132z" fill="url(#water)" stroke="#DAD5C6" stroke-opacity=".34"/>
+<path d="M175 883c168 19 338 19 610 0M175 931c175-10 373-10 610 0M175 978c200 13 414 13 610 0" stroke="#E3DFC9" stroke-opacity=".24"/>
+<path d="M100 743c72-53 112-51 180 0m-157 17c64-46 101-45 161 0m450-26c63-47 100-44 165 4m-148 18c59-42 93-39 144 4" stroke="#D5DC9D" stroke-opacity=".38" stroke-width="2"/>
+<circle cx="668" cy="644" r="6" fill="#D5DC9D" fill-opacity=".8"/><circle cx="668" cy="644" r="22" stroke="#D5DC9D" stroke-opacity=".3"/>
+</svg>

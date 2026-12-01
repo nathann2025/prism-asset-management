@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">A quiet architectural study</title>
+  <desc id="desc">Original fine-line artwork of a classical arch and distant horizon, created for PROJECT INVEST.</desc>
+  <defs>
+    <linearGradient id="fade" x1="380" y1="72" x2="380" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#D5DC9D" stop-opacity=".68"/><stop offset="1" stop-color="#D8DEC0" stop-opacity=".08"/></linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(0 300 -310 0 380 315)" gradientUnits="userSpaceOnUse"><stop stop-color="#D5DC9D" stop-opacity=".22"/><stop offset="1" stop-color="#D5DC9D" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="380" cy="330" r="300" fill="url(#light)"/>
+  <g stroke="url(#fade)" stroke-width="1.1">
+    <path d="M75 635V385c0-170 136-308 305-308s305 138 305 308v250"/>
+    <path d="M116 635V390c0-147 118-267 264-267s264 120 264 267v245"/>
+    <path d="M158 635V395c0-124 100-225 222-225s222 101 222 225v240"/>
+    <path d="M202 635V401c0-99 80-179 178-179s178 80 178 179v234"/>
+    <path d="M30 635h700M76 586h608M116 540h528M157 495h446M202 449h356"/>
+    <path d="M380 78v118m0 305v134M75 385h90m440 0h80" stroke-opacity=".56"/>
+    <path d="M76 622c104-20 202-29 304-29s200 9 304 29M76 608c104-20 202-29 304-29s200 9 304 29M76 594c104-20 202-29 304-29s200 9 304 29" stroke-opacity=".32"/>
+  </g>
+  <circle cx="380" cy="386" r="7" fill="#D5DC9D" fill-opacity=".8"/>
+  <circle cx="380" cy="386" r="20" stroke="#D5DC9D" stroke-opacity=".45"/>
+</svg>
